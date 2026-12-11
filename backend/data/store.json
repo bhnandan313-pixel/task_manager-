@@ -1,0 +1,60 @@
+{
+  "habits": [
+    {
+      "id": "habit_init_2",
+      "title": "Daily Deep Work Session",
+      "description": "60 minutes uninterrupted coding or reading",
+      "category": "Productivity",
+      "targetDaysPerWeek": 5,
+      "completedDates": [
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "habit_init_3",
+      "title": "Evening Stretches",
+      "description": "15 minutes full body mobility routines",
+      "category": "Fitness",
+      "targetDaysPerWeek": 6,
+      "completedDates": [
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "createdAt": "2026-12-01T21:00:00.000Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_init_1",
+      "title": "Implement Dark Mode UI Theme",
+      "description": "Style CSS variables with high contrast dark tones",
+      "priority": "High",
+      "isCompleted": true,
+      "dueDate": "2026-12-09",
+      "createdAt": "2026-12-08T09:15:00.000Z",
+      "completedAt": "2026-12-09T11:20:00.000Z"
+    },
+    {
+      "id": "task_init_3",
+      "title": "Organize Workspace Desk",
+      "description": "Clean cables and setup dual monitor arms",
+      "priority": "Low",
+      "isCompleted": true,
+      "dueDate": "2026-12-12",
+      "createdAt": "2026-12-09T08:00:00.000Z",
+      "completedAt": "2026-12-09T13:57:58.240Z"
+    },
+    {
+      "id": "task_1796824665187_ul890",
+      "title": "4 exam",
+      "description": "trynysy",
+      "priority": "Medium",
+      "isCompleted": true,
+      "dueDate": null,
+      "createdAt": "2026-12-09T13:57:45.187Z",
+      "completedAt": "2026-12-09T13:57:59.199Z"
+    }
+  ]
+}
